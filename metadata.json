@@ -1,0 +1,6 @@
+{
+  "name": "Development Packages Showcase",
+  "description": "An interactive showcase and cost estimator website for the collaborative development packages by Filmera and SMG (Self Mark Group), with real-time budget calculation and custom inquiry drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
